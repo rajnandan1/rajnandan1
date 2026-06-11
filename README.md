@@ -8,14 +8,14 @@ I build micro-SaaS products and self-hosted tools. Strong believer of the "it ju
 
 | Project                                                | Description                                                               | Stars   |
 | ------------------------------------------------------ | ------------------------------------------------------------------------- | ------- |
-| [Kener](https://github.com/rajnandan1/kener)           | Stunning, modern status pages — batteries included. Built with SvelteKit. | ⭐ 4.8k |
-| [Termo](https://github.com/rajnandan1/termo)           | Terminal emulator for the browser, built on top of xterm.                 | ⭐ 279  |
-| [Brutopia](https://github.com/rajnandan1/brutopia)     | A neo-brutalist Bootstrap theme focused on readability.                   | ⭐ 128  |
-| [go-tripper](https://github.com/rajnandan1/go-tripper) | Circuit breaker pattern implementation in Go.                             | ⭐ 15   |
-| [Ellipsis](https://github.com/rajnandan1/ellipsis)     | DOM-to-snapshot compression for efficient LLM processing.                 | ⭐ 5    |
-| [Atticus](https://github.com/rajnandan1/atticus)       | Framework-agnostic voice agent library powered by OpenAI Realtime API.    | ⭐ 3    |
-| [OkGit](https://github.com/rajnandan1/okgit)           | Write conventional commits easily from the CLI.                           | ⭐ 6    |
-| [such-skills](https://github.com/rajnandan1/such-skills) | A collection of plugins and skills utilities that help me work.          |         |
+| [Kener](https://github.com/rajnandan1/kener)           | Stunning, modern status pages — batteries included. Built with SvelteKit. | ![Kener Stars](https://img.shields.io/github/stars/rajnandan1/kener) |
+| [Termo](https://github.com/rajnandan1/termo)           | Terminal emulator for the browser, built on top of xterm.                 | ![Termo Stars](https://img.shields.io/github/stars/rajnandan1/termo) |
+| [Brutopia](https://github.com/rajnandan1/brutopia)     | A neo-brutalist Bootstrap theme focused on readability.                   | ![Brutopia Stars](https://img.shields.io/github/stars/rajnandan1/brutopia) |
+| [go-tripper](https://github.com/rajnandan1/go-tripper) | Circuit breaker pattern implementation in Go.                             | ![go-tripper Stars](https://img.shields.io/github/stars/rajnandan1/go-tripper) |
+| [Ellipsis](https://github.com/rajnandan1/ellipsis)     | DOM-to-snapshot compression for efficient LLM processing.                 | ![Ellipsis Stars](https://img.shields.io/github/stars/rajnandan1/ellipsis) |
+| [Atticus](https://github.com/rajnandan1/atticus)       | Framework-agnostic voice agent library powered by OpenAI Realtime API.    | ![Atticus Stars](https://img.shields.io/github/stars/rajnandan1/atticus) |
+| [OkGit](https://github.com/rajnandan1/okgit)           | Write conventional commits easily from the CLI.                           | ![OkGit Stars](https://img.shields.io/github/stars/rajnandan1/okgit) |
+| [such-skills](https://github.com/rajnandan1/such-skills) | A collection of plugins and skills utilities that help me work.          | ![such-skills Stars](https://img.shields.io/github/stars/rajnandan1/such-skills) |
 
 ## Writing
 
