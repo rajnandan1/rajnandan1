@@ -19,7 +19,7 @@ I build micro-SaaS products and self-hosted tools. Strong believer of the "it ju
 
 ## Writing
 
-I write about engineering, self-hosting, and building things at [rajnandan.com/blogs](https://www.rajnandan.com/posts/) and on [Medium](https://medium.com/@rajnandan).
+I write about engineering, self-hosting, and building things at [blogs](https://www.rajnandan.com/posts/) and on [Medium](https://medium.com/@rajnandan).
 
 ## Links
 
