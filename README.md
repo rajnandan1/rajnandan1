@@ -3,14 +3,14 @@
 I build tools for AI coding agents: memory, skills, guardrails and evals. I am also the creator of **[Kener](https://github.com/rajnandan1/kener)**, an open-source status page.
 
 
-## ⭐ Kener
+## Kener
 
 [![Kener Stars](https://img.shields.io/github/stars/rajnandan1/kener?style=for-the-badge&label=stars)](https://github.com/rajnandan1/kener)
 [![Kener Docker Pulls](https://img.shields.io/docker/pulls/rajnandan1/kener?style=for-the-badge)](https://hub.docker.com/r/rajnandan1/kener)
 
 **[Kener](https://github.com/rajnandan1/kener)** gives you a modern, self-hosted status page, batteries included. Built with SvelteKit. See it live at [kener.ing](https://kener.ing).
 
-## 🤖 AI & Agent Engineering
+## AI & Agent Engineering
 
 | Project | What it does | Area |
 | --- | --- | --- |
